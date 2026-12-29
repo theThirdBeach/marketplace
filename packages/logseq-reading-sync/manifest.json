@@ -1,0 +1,12 @@
+{
+  "title": "Reading Sync",
+  "description": "Universal, non-destructive reading highlights and notes sync for Logseq DB and Markdown graphs. Supports Kindle, Libby, KOReader, Kobo, Readest, Moon+ Reader, CSV exports, Grimmory/Booklore, Readwise, Kavita, Wallabag, Karakeep/Hoarder, and WebDAV folders.",
+  "author": "theThirdBeach",
+  "repo": "theThirdBeach/logseq-reading-sync",
+  "icon": "./icon.svg",
+  "theme": false,
+  "effect": false,
+  "supportsDB": true,
+  "supportsDBOnly": false,
+  "web": false
+}
